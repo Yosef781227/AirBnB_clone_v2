@@ -13,6 +13,8 @@ from models.place import Place
 from models.review import Review
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     """Defines the HolbertonBnB command interpreter."""
 
